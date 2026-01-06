@@ -37,6 +37,20 @@
   - `NAVER_MAP_CLIENT_ID`: 지도 렌더링을 위한 클라이언트 ID (필수).
   - `NAVER_MAP_CLIENT_SECRET`: 필요한 경우 서버 측 인증용으로 사용.
   - `NODE_ENV`: 'dev' | 'prod' | 'stage' 환경 구분.
+- **Git Commit Convention:**
+  - `feat`: 새로운 기능 추가
+  - `fix`: 버그 수정
+  - `docs`: 문서 수정
+  - `style`: 코드 포맷팅
+  - `refactor`: 코드 리팩토링
+  - `test`: 테스트 코드 추가
+  - `chore`: 빌드 업무 수정 등
+- **Commit Process:** 커밋을 수행하기 전, 변경된 파일(`git status`)과 제안하는 커밋 메시지를 사용자에게 보고하고 **반드시 승인을 받은 후**에 커밋을 실행(`git commit`)할 것.
+- **Decision Making:** 중요한 구현 결정이나 기술적 선택이 필요한 경우, 단독으로 처리하지 말고 2~3가지의 옵션(장단점 포함)을 사용자에게 제시하여 선택할 수 있게 할 것.
+- **Code Review:**
+  - 작성한 모든 코드는 PR 생성 전 `Render Diffs` 등을 활용해 자체 리뷰(Self-Review)를 수행할 것.
+  - 사용자의 리뷰 피드백을 최우선으로 반영하며, 논쟁보다는 건설적인 방향으로 수용할 것.
+- **Work Log:** 작업 완료 후, 프로젝트 루트의 `WORKLOG.md` 파일에 작업 날짜, 작업 내용(Task), 변경 파일 목록을 기록할 것.
 
 ## 5. Deployment (배포)
 - **Docker:** 애플리케이션을 Docker 컨테이너로 빌드할 것.
